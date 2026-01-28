@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dinosaur silhouette -->
+    <!-- Body -->
+    <path
+        android:fillColor="#535353"
+        android:pathData="M40,55 L40,75 L65,75 L65,55 Z"/>
+    <!-- Head -->
+    <path
+        android:fillColor="#535353"
+        android:pathData="M55,40 L55,58 L75,58 L75,40 Z"/>
+    <!-- Eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,45 L67,50 L72,50 L72,45 Z"/>
+    <!-- Tail -->
+    <path
+        android:fillColor="#535353"
+        android:pathData="M28,55 L40,48 L40,68 Z"/>
+    <!-- Front leg -->
+    <path
+        android:fillColor="#535353"
+        android:pathData="M55,75 L55,85 L60,85 L60,75 Z"/>
+    <!-- Back leg -->
+    <path
+        android:fillColor="#535353"
+        android:pathData="M43,75 L43,85 L48,85 L48,75 Z"/>
+    <!-- Arm -->
+    <path
+        android:fillColor="#535353"
+        android:pathData="M60,60 L60,65 L68,65 L68,60 Z"/>
+</vector>
